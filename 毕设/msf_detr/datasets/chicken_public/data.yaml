@@ -1,0 +1,5 @@
+path: C:/D/obsidian笔记/毕设/msf_detr/datasets/chicken_public
+train: train/images
+val: val/images
+nc: 2
+names: ['chicken', 'abnormal_dead']
